@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غسول | غسول الفم الطبيعي 100% بنقاء الطبيعة وأصالة التراث</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="اكتشف غسول؛ أول مزيل لرائحة الفم ومطهر طبيعي 100% بتركيبة البودرة المبتكرة من النعناع والملح النقي والأعشاب العضوية. انتعاش فوري يدوم طويلاً بدون كيماويات.">
+    <meta name="keywords" content="غسول, غسول فم طبيعي, رائحة الفم الكريهة, العناية بالفم, نعناع وملح, منتجات عضوية, غسول بودرة">
+    <meta name="author" content="Ghasoul Brand">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="غسول | غسول الفم الطبيعي 100%">
+    <meta property="og:description" content="تخلص من رائحة الفم الكريهة فوراً وبطريقة طبيعية 100% مع تركيبة البودرة المبتكرة بالنعناع والملح النقي.">
+    <meta property="og:image" content="assets/POSTER 2.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AlpineJS for Interactive UI -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <!-- Tailwind Config Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#11322b',      /* Deep Forest Green from logo */
+                            greenLight: '#1a453d', /* Mid Green */
+                            beige: '#d5bc9e',      /* Sand / Heritage Gold from logo */
+                            beigeLight: '#f3eade', /* Soft warm beige */
+                            cream: '#fcfbf9',      /* Pure background cream */
+                            leaf: '#2c5e53',
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Animations & Styles */
+        body {
+            font-family: 'Tajawal', 'Cairo', sans-serif;
+            background-color: #fcfbf9;
+            color: #1e293b;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #11322b 30%, #d5bc9e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#d5bc9e 0.5px, transparent 0.5px), radial-gradient(#d5bc9e 0.5px, #fcfbf9 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            opacity: 0.15;
+        }
+
+        .smooth-shadow {
+            box-shadow: 0 10px 30px -10px rgba(17, 50, 43, 0.08), 0 1px 3px rgba(17, 50, 43, 0.02);
+        }
+
+        .hover-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -15px rgba(17, 50, 43, 0.12);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fcfbf9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d5bc9e;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #11322b;
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(3deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Pulse Accent */
+        @keyframes pulse-custom {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.95; }
+        }
+        .pulse-btn {
+            animation: pulse-custom 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden" x-data="{ mobileMenuOpen: false }">
+
+    <!-- Top Banner (Limited Offer Announcement) -->
+    <div class="bg-brand-dark text-white text-center py-2 px-4 text-sm font-medium tracking-wide border-b border-brand-beige/20 z-50 relative">
+        <span class="inline-flex items-center gap-2">
+            <span class="flex h-2 w-2 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-beige opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-beige"></span>
+            </span>
+            <span>عروض إطلاق حصرية بمناسبة الافتتاح: شحن مجاني للطلبات فوق 4500 د.ج!</span>
+        </span>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="bg-brand-cream/80 backdrop-blur-md sticky top-0 z-40 border-b border-brand-beige/10 smooth-shadow transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <img src="assets/Artboard 3 copy 2.png" alt="غسول - Ghasoul Logo" class="h-14 w-auto transform transition-transform group-hover:scale-105 duration-300">
+                <span class="hidden sm:inline-block font-cairo font-bold text-2xl text-brand-dark tracking-wide">
+                    غسول <span class="text-brand-beige font-light">Ghasoul</span>
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-brand-dark/95">
+                <a href="#why-ghasoul" class="hover:text-brand-beige transition-colors">لماذا غسول؟</a>
+                <a href="#problem-solution" class="hover:text-brand-beige transition-colors">المشكلة والحل</a>
+                <a href="#ingredients" class="hover:text-brand-beige transition-colors">المكونات الطبيعية</a>
+                <a href="#how-to-use" class="hover:text-brand-beige transition-colors">طريقة الاستخدام</a>
+                <a href="#testimonials" class="hover:text-brand-beige transition-colors">تجارب العملاء</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="https://www.instagram.com/lotion_officiel/?__pwa=1#" target="_blank" rel="noopener noreferrer" class="bg-brand-dark hover:bg-brand-greenLight text-white px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 shadow-md border border-brand-beige/20 hover:border-brand-beige flex items-center gap-2">
+                    <i class="fa-solid fa-cart-shopping text-brand-beige text-xs"></i>
+                    <span>اطلب الآن</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden text-brand-dark focus:outline-none p-2" aria-label="Toggle Menu">
+                <i :class="mobileMenuOpen ? 'fa-solid fa-xmark text-2xl' : 'fa-solid fa-bars text-2xl'"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div x-show="mobileMenuOpen" x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 -translate-y-4" x-transition:enter-end="opacity-100 translate-y-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 -translate-y-4" class="md:hidden bg-brand-cream border-t border-brand-beige/20 px-4 pt-4 pb-6 space-y-3 smooth-shadow absolute w-full left-0 right-0">
+            <a href="#why-ghasoul" @click="mobileMenuOpen = false" class="block py-2.5 px-4 rounded-lg hover:bg-brand-beige/10 font-semibold text-brand-dark">لماذا غسول؟</a>
+            <a href="#problem-solution" @click="mobileMenuOpen = false" class="block py-2.5 px-4 rounded-lg hover:bg-brand-beige/10 font-semibold text-brand-dark">المشكلة والحل</a>
+            <a href="#ingredients" @click="mobileMenuOpen = false" class="block py-2.5 px-4 rounded-lg hover:bg-brand-beige/10 font-semibold text-brand-dark">المكونات الطبيعية</a>
+            <a href="#how-to-use" @click="mobileMenuOpen = false" class="block py-2.5 px-4 rounded-lg hover:bg-brand-beige/10 font-semibold text-brand-dark">طريقة الاستخدام</a>
+            <a href="#testimonials" @click="mobileMenuOpen = false" class="block py-2.5 px-4 rounded-lg hover:bg-brand-beige/10 font-semibold text-brand-dark">تجارب العملاء</a>
+            <div class="pt-4 border-t border-brand-beige/20">
+                <a href="https://www.instagram.com/lotion_officiel/?__pwa=1#" target="_blank" rel="noopener noreferrer" @click="mobileMenuOpen = false" class="block bg-brand-dark text-white text-center py-3 rounded-full font-bold shadow-md">
+                    اطلب الآن
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-12 pb-24 md:pt-20 md:pb-32 overflow-hidden bg-brand-cream">
+        <!-- Visual Accent Background Circles -->
+        <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-brand-beige/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-32 w-[500px] h-[500px] rounded-full bg-brand-dark/5 blur-3xl pointer-events-none"></div>
+        
+        <!-- Pattern Overlay -->
+        <div class="absolute inset-0 bg-pattern pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Hero Text (Right column in RTL) -->
+                <div class="lg:col-span-7 space-y-8 text-right order-2 lg:order-1">
+                    
+                    <!-- Sub-badge -->
+                    <div class="inline-flex items-center gap-2 bg-brand-dark/5 border border-brand-dark/10 px-4 py-1.5 rounded-full text-brand-dark text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-leaf text-brand-beige"></i>
+                        <span>تركيبة تقليدية من عمق التراث العربي</span>
+                    </div>
+
+                    <!-- Title -->
+                    <h1 class="font-cairo font-extrabold text-4xl sm:text-5xl lg:text-6xl text-brand-dark leading-tight">
+                        انتعاشٌ فوريٌّ <span class="text-gradient">بنقاء الطبيعة</span> 
+                        <br>وأصالة التراث العربي
+                    </h1>
+
+                    <!-- Paragraph -->
+                    <p class="text-slate-600 text-lg md:text-xl leading-relaxed max-w-2xl">
+                        اكتشف <strong class="text-brand-dark">غسول (Ghasoul)</strong>؛ أول مطهر ومزيل لرائحة الفم طبيعي 100% بتركيبة البودرة المبتكرة والتقليدية. توليفة غنية من خلاصة أوراق النعناع البري المنعش، الملح الصخري النقي، وأعشاب طبيعية مختارة بعناية لتنظيف عميق ونفس عطِر يدوم طويلاً.
+                    </p>
+
+                    <!-- Trust indicators -->
+                    <div class="grid grid-cols-3 gap-4 pt-2 max-w-lg border-t border-brand-beige/20">
+                        <div class="flex flex-col items-center lg:items-start text-center lg:text-right">
+                            <span class="font-bold text-xl text-brand-dark">100%</span>
+                            <span class="text-xs text-slate-500">طبيعي وعضوي</span>
+                        </div>
+                        <div class="flex flex-col items-center lg:items-start text-center lg:text-right border-x border-brand-beige/20 px-4">
+                            <span class="font-bold text-xl text-brand-dark">خالٍ من</span>
+                            <span class="text-xs text-slate-500">الكحول والكيماويات</span>
+                        </div>
+                        <div class="flex flex-col items-center lg:items-start text-center lg:text-right">
+                            <span class="font-bold text-xl text-brand-dark">فوري</span>
+                            <span class="text-xs text-slate-500">يدوم طوال اليوم</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4 justify-start">
+                        <a href="https://www.instagram.com/lotion_officiel/?__pwa=1#" target="_blank" rel="noopener noreferrer" class="pulse-btn bg-brand-dark hover:bg-brand-greenLight text-white text-center py-4 px-8 rounded-full font-bold text-lg transition-all duration-300 shadow-xl border border-brand-beige/30 flex items-center justify-center gap-3">
+                            <span>احصل على انتعاشك الطبيعي الآن</span>
+                            <i class="fa-solid fa-arrow-left text-brand-beige"></i>
+                        </a>
+                        <a href="#why-ghasoul" class="bg-white hover:bg-slate-50 text-brand-dark text-center py-4 px-8 rounded-full font-semibold text-lg transition-all duration-300 shadow-md border border-slate-200 flex items-center justify-center gap-2">
+                            <span>لماذا غسول؟</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image Showcase (Left column in RTL) -->
+                <div class="lg:col-span-5 flex justify-center order-1 lg:order-2">
+                    <div class="relative w-full max-w-md md:max-w-lg">
+                        
+                        <!-- Glow Backing -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-brand-beige/20 to-brand-dark/20 rounded-3xl filter blur-2xl transform scale-95 pointer-events-none"></div>
+                        
+                        <!-- Main Product Frame -->
+                        <div class="relative bg-white p-4 rounded-3xl border border-brand-beige/20 shadow-2xl overflow-hidden transform rotate-2 hover:rotate-0 transition-transform duration-500 ease-out">
+                            <img src="assets/PK.jpg" alt="غسول - عبوة المنتج الفاخرة" class="w-full h-auto rounded-2xl object-cover">
+                            
+                            <!-- Sticker overlay -->
+                            <div class="absolute top-8 left-8 bg-brand-dark text-brand-beige border border-brand-beige/30 px-4 py-2 rounded-full font-bold text-xs uppercase tracking-wider shadow-lg flex items-center gap-1.5 animate-bounce">
+                                <i class="fa-solid fa-star"></i>
+                                <span>الأكثر مبيعاً</span>
+                            </div>
+                        </div>
+
+                        <!-- Secondary visual badge: authentic poster concept hint -->
+                        <div class="absolute -bottom-6 -left-6 bg-brand-cream border border-brand-beige p-3 rounded-2xl shadow-xl flex items-center gap-3 max-w-[200px] animate-float">
+                            <img src="assets/Artboard 3 copy 3.png" alt="شعار المهراس" class="w-12 h-12 rounded-lg object-contain bg-brand-dark/5 p-1">
+                            <div class="text-right">
+                                <p class="text-xs text-slate-400">إلهام الهوية</p>
+                                <p class="text-sm font-bold text-brand-dark">أصالة المهراس العربي</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem & Solution Section -->
+    <section id="problem-solution" class="py-20 md:py-28 bg-white border-y border-brand-beige/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-beige font-semibold uppercase tracking-wider text-sm">مقارنة واعية</span>
+                <h2 class="font-cairo font-bold text-3xl md:text-4xl text-brand-dark">لماذا حان الوقت للتخلي عن غسول الفم التقليدي؟</h2>
+                <div class="w-16 h-1 bg-brand-beige mx-auto rounded"></div>
+                <p class="text-slate-500">أغلب منتجات العناية بالفم التجارية تحل مشكلة لتخلق مشاكل أخرى. إليك مقارنة صادقة تبين لك الفرق.</p>
+            </div>
+
+            <!-- Grid Comparison -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- The Chemical Problem Card -->
+                <div class="bg-slate-50 rounded-3xl p-8 md:p-10 border border-slate-200 smooth-shadow relative overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="bg-red-100 text-red-600 w-12 h-12 rounded-2xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-solid fa-circle-xmark"></i>
+                            </span>
+                            <div class="text-right">
+                                <h3 class="font-cairo font-bold text-xl text-slate-800">غسول الفم التجاري (الكيميائي)</h3>
+                                <p class="text-xs text-slate-400">الخيارات الصناعية الشائعة</p>
+                            </div>
+                        </div>
+
+                        <!-- Points List -->
+                        <ul class="space-y-4 text-right">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-minus text-red-500 mt-1.5 text-xs"></i>
+                                <span class="text-slate-600"><strong class="text-slate-800">يحتوي على الكحول:</strong> مما يسبب جفافاً شديداً في الفم ويقضي على اللعاب المفيد.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-minus text-red-500 mt-1.5 text-xs"></i>
+                                <span class="text-slate-600"><strong class="text-slate-800">مواد كيميائية وألوان اصطناعية:</strong> مواد مثل البارابين والتريكلوسان التي قد تضر بصحة الفم واللثة على المدى الطويل.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-minus text-red-500 mt-1.5 text-xs"></i>
+                                <span class="text-slate-600"><strong class="text-slate-800">تأثير مؤقت وقصير المدى:</strong> يغطي رائحة الفم بالعطور القوية لبضع دقائق فقط ثم يزول تأثيره.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-minus text-red-500 mt-1.5 text-xs"></i>
+                                <span class="text-slate-600"><strong class="text-slate-800">إحساس بالحرقان:</strong> يسبب ألماً وتهييجاً للأنسجة الناعمة داخل الفم.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-200/60 text-xs text-slate-400 text-center">
+                        تسبب التركيبات الكيميائية خللاً في التوازن البكتيري الطبيعي للفم.
+                    </div>
+                </div>
+
+                <!-- The Natural Solution Card (Ghasoul) -->
+                <div class="bg-brand-dark text-white rounded-3xl p-8 md:p-10 border border-brand-beige/20 smooth-shadow relative overflow-hidden flex flex-col justify-between transform md:-translate-y-4 shadow-2xl">
+                    <!-- Background Leaf Accent -->
+                    <div class="absolute -bottom-16 -right-16 text-brand-beige/5 text-9xl select-none pointer-events-none">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="bg-brand-beige text-brand-dark w-12 h-12 rounded-2xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </span>
+                            <div class="text-right">
+                                <h3 class="font-cairo font-bold text-xl text-white">بودرة "غسول" الطبيعية 100%</h3>
+                                <p class="text-xs text-brand-beige">النقاء والأصالة في عبوة واحدة</p>
+                            </div>
+                        </div>
+
+                        <!-- Points List -->
+                        <ul class="space-y-4 text-right">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-plus text-brand-beige mt-1.5 text-xs"></i>
+                                <span class="text-slate-200"><strong class="text-white">خالٍ تماماً من الكحول:</strong> يعقم ويرطب الفم طبيعياً ويحفز إفراز اللعاب الصحي.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-plus text-brand-beige mt-1.5 text-xs"></i>
+                                <span class="text-slate-200"><strong class="text-white">مكونات طبيعية نقية:</strong> مزيج متوازن من النعناع، الملح الصخري، ومركبات الأعشاب العضوية بدون أي إضافة كيميائية.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-plus text-brand-beige mt-1.5 text-xs"></i>
+                                <span class="text-slate-200"><strong class="text-white">يقضي على الرائحة من جذورها:</strong> الملح والنعناع يطهران البكتيريا المسببة للروائح في عمق الفم لضمان نفس منعش يدوم طويلاً.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-plus text-brand-beige mt-1.5 text-xs"></i>
+                                <span class="text-slate-200"><strong class="text-white">لطيف ومنعش:</strong> يمنحك راحة واسترخاء فوري لنفسك ولثتك دون أي حرقان أو تهيج.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-brand-beige/10 text-xs text-brand-beige/70 text-center">
+                        حماية متكاملة تعتمد على آليات الدفاع الطبيعية للفم.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Ghasoul? Features & Ingredients Section -->
+    <section id="why-ghasoul" class="py-20 md:py-28 bg-brand-cream relative">
+        <div class="absolute inset-0 bg-pattern pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-beige font-semibold uppercase tracking-wider text-sm">مميزات المنتج</span>
+                <h2 class="font-cairo font-bold text-3xl md:text-4xl text-brand-dark">ما الذي يجعل "غسول" استثنائياً؟</h2>
+                <div class="w-16 h-1 bg-brand-beige mx-auto rounded"></div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-2xl p-6 border border-brand-beige/25 hover-card transition-all duration-300 smooth-shadow text-center flex flex-col items-center">
+                    <span class="w-14 h-14 bg-brand-dark/5 rounded-full flex items-center justify-center text-brand-dark mb-4 text-2xl">
+                        <i class="fa-solid fa-leaf"></i>
+                    </span>
+                    <h3 class="font-cairo font-bold text-lg text-brand-dark mb-2">طبيعي 100%</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        منتج خالٍ تماماً من الكيماويات، ألوان الغذاء، والمواد الحافظة. نقي كلياً ومصنوع من مكونات نباتية برية وعضوية.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-2xl p-6 border border-brand-beige/25 hover-card transition-all duration-300 smooth-shadow text-center flex flex-col items-center">
+                    <span class="w-14 h-14 bg-brand-dark/5 rounded-full flex items-center justify-center text-brand-dark mb-4 text-2xl">
+                        <i class="fa-solid fa-mortar-pestle"></i>
+                    </span>
+                    <h3 class="font-cairo font-bold text-lg text-brand-dark mb-2">أصالة مستوحاة من التراث</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        مستوحى من أداة "المهراس" العربية التقليدية لربط الحاضر بأصالة الماضي وعافيته الطبيعية.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-2xl p-6 border border-brand-beige/25 hover-card transition-all duration-300 smooth-shadow text-center flex flex-col items-center">
+                    <span class="w-14 h-14 bg-brand-dark/5 rounded-full flex items-center justify-center text-brand-dark mb-4 text-2xl">
+                        <i class="fa-solid fa-snowflake"></i>
+                    </span>
+                    <h3 class="font-cairo font-bold text-lg text-brand-dark mb-2">انتعاش النعناع والملح</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        مزيج فريد من النعناع البري الفائق الانتعاش مع الملح الصخري المعقم لحماية شاملة ونَفَس طيب.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-white rounded-2xl p-6 border border-brand-beige/25 hover-card transition-all duration-300 smooth-shadow text-center flex flex-col items-center">
+                    <span class="w-14 h-14 bg-brand-dark/5 rounded-full flex items-center justify-center text-brand-dark mb-4 text-2xl">
+                        <i class="fa-solid fa-jar"></i>
+                    </span>
+                    <h3 class="font-cairo font-bold text-lg text-brand-dark mb-2">تركيبة بودرة اقتصادية</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        تركيبة جافة فريدة تجعله يدوم طويلاً وصديقاً للبيئة؛ كمية صغيرة كافية للحصول على فعالية قصوى.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Ingredients Spotlight (Interactive/Visual) -->
+            <div id="ingredients" class="mt-20 bg-brand-dark text-white rounded-3xl p-8 md:p-12 border border-brand-beige/20 smooth-shadow relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-beige/10 rounded-full blur-2xl"></div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6 text-right">
+                        <span class="text-brand-beige font-semibold uppercase tracking-wider text-xs">سر التركيبة الفعالة</span>
+                        <h3 class="font-cairo font-bold text-2xl md:text-3xl text-white">المكونات النقية لغسول</h3>
+                        <p class="text-slate-300 text-base leading-relaxed">
+                            تم اختيار كل مكون لغسول بعناية فائقة وتجربته في طب الأعشاب التقليدي لتقديم نتائج حقيقية تدعم صحة الأسنان واللثة.
+                        </p>
+
+                        <!-- Ingredient Items list with icons -->
+                        <div class="space-y-4 pt-2">
+                            <div class="flex gap-4 items-start">
+                                <span class="bg-brand-beige/20 text-brand-beige p-2 rounded-xl mt-1"><i class="fa-solid fa-leaf"></i></span>
+                                <div class="text-right">
+                                    <h4 class="font-bold text-lg text-white">النعناع العضوي المجفف</h4>
+                                    <p class="text-sm text-slate-300">يمنحك نفساً بارداً منعشاً فوراً ويحارب الميكروبات المسببة للروائح بالفم.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <span class="bg-brand-beige/20 text-brand-beige p-2 rounded-xl mt-1"><i class="fa-solid fa-cubes"></i></span>
+                                <div class="text-right">
+                                    <h4 class="font-bold text-lg text-white">الملح الصخري النقي</h4>
+                                    <p class="text-sm text-slate-300">مطهر ومعقم فائق الفعالية يساعد في موازنة حموضة الفم وتقليل تكاثر البكتيريا.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <span class="bg-brand-beige/20 text-brand-beige p-2 rounded-xl mt-1"><i class="fa-solid fa-seedling"></i></span>
+                                <div class="text-right">
+                                    <h4 class="font-bold text-lg text-white">خلاصة الأعشاب والتوابل التراثية</h4>
+                                    <p class="text-sm text-slate-300">مزيج سري دافئ يقوي نسيج اللثة، يخفف الالتهابات، ويزيد من إفراز اللعاب المفيد.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Ingredient Visual mockup Showcase -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative max-w-sm w-full">
+                            <!-- Visual image displaying herbal elements -->
+                            <img src="assets/POSTER 2.jpg" alt="غسول - مكونات طبيعية أصيلة" class="rounded-2xl border border-brand-beige/30 shadow-2xl object-cover w-full h-[350px] lg:h-[400px]">
+                            <div class="absolute bottom-4 left-4 right-4 bg-brand-dark/95 backdrop-blur-sm border border-brand-beige/20 p-4 rounded-xl text-center">
+                                <p class="text-brand-beige font-semibold text-sm">مزيج نقي بالمهراس</p>
+                                <p class="text-xs text-slate-300">مطحون وممزوج بدقة متناهية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section id="how-to-use" class="py-20 md:py-28 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-beige font-semibold uppercase tracking-wider text-sm">خطوات بسيطة</span>
+                <h2 class="font-cairo font-bold text-3xl md:text-4xl text-brand-dark">طريقة الاستخدام والتحضير</h2>
+                <div class="w-16 h-1 bg-brand-beige mx-auto rounded"></div>
+                <p class="text-slate-500">لأن غسول يأتي في شكل بودرة نقية خالية من السوائل المضافة والكيماويات الحافظة، يمكنك تحضيره بسهولة تامة:</p>
+            </div>
+
+            <!-- Steps Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative">
+                
+                <!-- Connection Line (Desktop) -->
+                <div class="hidden md:block absolute top-1/2 left-[15%] right-[15%] h-0.5 bg-brand-beige/20 -z-10 transform -translate-y-8"></div>
+
+                <!-- Step 1 -->
+                <div class="bg-brand-cream border border-brand-beige/20 rounded-2xl p-8 text-center flex flex-col items-center shadow-md hover-card transition-all duration-300">
+                    <span class="w-16 h-16 bg-brand-dark text-brand-beige rounded-2xl flex items-center justify-center font-bold text-2xl mb-6 shadow-md relative">
+                        <span>1</span>
+                        <span class="absolute -top-2 -right-2 bg-brand-beige text-brand-dark w-6 h-6 rounded-full flex items-center justify-center text-xs"><i class="fa-solid fa-spoon"></i></span>
+                    </span>
+                    <h3 class="font-cairo font-bold text-xl text-brand-dark mb-3">خذ مقدار ملعقة</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        استخدم الملعقة المرفقة لأخذ نصف ملعقة صغيرة من بودرة "غسول" المركزة وضعها في الكوب.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-brand-cream border border-brand-beige/20 rounded-2xl p-8 text-center flex flex-col items-center shadow-md hover-card transition-all duration-300">
+                    <span class="w-16 h-16 bg-brand-dark text-brand-beige rounded-2xl flex items-center justify-center font-bold text-2xl mb-6 shadow-md relative">
+                        <span>2</span>
+                        <span class="absolute -top-2 -right-2 bg-brand-beige text-brand-dark w-6 h-6 rounded-full flex items-center justify-center text-xs"><i class="fa-solid fa-water"></i></span>
+                    </span>
+                    <h3 class="font-cairo font-bold text-xl text-brand-dark mb-3">أضف الماء والخلط</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        أضف ربع كوب من الماء الدافئ وحرك البودرة بلطف لبضع ثوانٍ حتى تمتزج المكونات وتنشط تماماً.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-brand-cream border border-brand-beige/20 rounded-2xl p-8 text-center flex flex-col items-center shadow-md hover-card transition-all duration-300">
+                    <span class="w-16 h-16 bg-brand-dark text-brand-beige rounded-2xl flex items-center justify-center font-bold text-2xl mb-6 shadow-md relative">
+                        <span>3</span>
+                        <span class="absolute -top-2 -right-2 bg-brand-beige text-brand-dark w-6 h-6 rounded-full flex items-center justify-center text-xs"><i class="fa-solid fa-face-smile"></i></span>
+                    </span>
+                    <h3 class="font-cairo font-bold text-xl text-brand-dark mb-3">تمضمض واستمتع</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        تمضمض بالخليط لمدة 30 ثانية لتشعر بنظافة وانتعاش فوري ممتد لساعات طوال اليوم.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Authentic details collage -->
+            <div class="mt-16 bg-brand-beigeLight/40 rounded-3xl p-6 md:p-8 border border-brand-beige/30 flex flex-col md:flex-row gap-6 items-center">
+                <div class="w-20 h-20 shrink-0 bg-white rounded-full border border-brand-beige/50 p-2 flex items-center justify-center">
+                    <img src="assets/Artboard 3 copy 2.png" alt="غسول - شعار المهراس" class="w-14 h-14 object-contain">
+                </div>
+                <div class="text-right">
+                    <h4 class="font-bold text-brand-dark text-lg mb-1">لماذا البودرة أفضل?</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        التركيبة الجافة (البودرة) تحمي المكونات النشطة وتعطيك الفعالية الكاملة لحظة الاستخدام فقط. كما أنها تحافظ على المنتج لمدة طويلة جداً طبيعياً دون الحاجة إلى إضافة قطرة واحدة من المواد الكيميائية الحافظة الضارة.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Social Proof & Testimonials Section -->
+    <section id="testimonials" class="py-20 md:py-28 bg-brand-cream relative overflow-hidden">
+        <div class="absolute inset-0 bg-pattern pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-beige font-semibold uppercase tracking-wider text-sm">آراء حقيقية</span>
+                <h2 class="font-cairo font-bold text-3xl md:text-4xl text-brand-dark">ماذا يقول عملاؤنا عن "غسول"؟</h2>
+                <div class="w-16 h-1 bg-brand-beige mx-auto rounded"></div>
+            </div>
+
+            <!-- Testimonials Slider/Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-white rounded-2xl p-8 border border-brand-beige/20 shadow-md flex flex-col justify-between hover-card transition-all duration-300">
+                    <div class="space-y-4">
+                        <!-- Rating Stars -->
+                        <div class="text-amber-400 flex gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed italic text-right">
+                            "كنت أعاني من جفاف اللثة المزمن بسبب استخدام غسولات الفم الكحولية التجارية. نصحني صديق بتجربة بودرة 'غسول'، والنتائج مذهلة! الفم رطب ومنتعش لساعات والنعناع طبيعي ونقي تماماً."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-beige/25 flex items-center justify-center font-bold text-brand-dark">
+                            أ.م
+                        </div>
+                        <div class="text-right">
+                            <h4 class="font-bold text-sm text-brand-dark">أحمد منصور</h4>
+                            <p class="text-xs text-slate-400">جدة، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white rounded-2xl p-8 border border-brand-beige/20 shadow-md flex flex-col justify-between hover-card transition-all duration-300">
+                    <div class="space-y-4">
+                        <!-- Rating Stars -->
+                        <div class="text-amber-400 flex gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed italic text-right">
+                            "كطبيبة أسنان، أهتم كثيراً بسلامة المكونات. تركيبة 'غسول' المعتمدة على الملح النقي والنعناع خيار ممتاز لمن يريد تعقيماً طبيعياً دون قتل البكتيريا النافعة في الفم. رائعة واقتصادية."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-beige/25 flex items-center justify-center font-bold text-brand-dark">
+                            د.س
+                        </div>
+                        <div class="text-right">
+                            <h4 class="font-bold text-sm text-brand-dark">د. سارة عيسى</h4>
+                            <p class="text-xs text-slate-400">أخصائية أسنان وجراحة فم</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white rounded-2xl p-8 border border-brand-beige/20 shadow-md flex flex-col justify-between hover-card transition-all duration-300">
+                    <div class="space-y-4">
+                        <!-- Rating Stars -->
+                        <div class="text-amber-400 flex gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed italic text-right">
+                            "التصميم والتغليف يعبران عن الهوية بشكل رائع، وفكرة الملعقة الخشبية ملهمة جداً. والجميل أن رائحة الفم الصباحية اختفت تماماً بعد استخدامه ليلاً قبل النوم. أنصح به بشدة."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-beige/25 flex items-center justify-center font-bold text-brand-dark">
+                            ل.ع
+                        </div>
+                        <div class="text-right">
+                            <h4 class="font-bold text-sm text-brand-dark">ليلى عبد الله</h4>
+                            <p class="text-xs text-slate-400">دبي، الإمارات العربية المتحدة</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Brand Identity Graphic Gallery Highlight -->
+            <div class="mt-20 text-center">
+                <p class="text-slate-500 mb-8 font-semibold text-sm">جانب من الهوية الفاخرة المعتمدة لـ "غسول"</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-md border border-brand-beige/10">
+                        <img src="assets/POSTER  زاكي 02.jpg" alt="غسول - بوستر زاكي" class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md border border-brand-beige/10">
+                        <img src="assets/IDENTITY .jpg" alt="غسول - الهوية البصرية" class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md border border-brand-beige/10">
+                        <img src="assets/download (30) copy.jpg" alt="غسول - عبوات عصرية" class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md border border-brand-beige/10">
+                        <img src="assets/الغلاف copy.jpg" alt="غسول - الغلاف الفاخر" class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Checkout / Offer & Order Form Section -->
+    <section id="order-form" class="py-20 md:py-28 bg-white border-t border-brand-beige/15" x-data="{ 
+        selectedOffer: 2, 
+        offers: {
+            1: { name: 'عبوة واحدة من غسول', price: 2900, oldPrice: 4000, shipping: 600, note: 'مثالية للتجربة والاختبار' },
+            2: { name: 'عبوتان (الأكثر طلباً وتوفيراً)', price: 4900, oldPrice: 8000, shipping: 0, note: 'توفير 40% + شحن مجاني تماماً' },
+            3: { name: '3 عبوات + طقم ملاعق خشبية هدية', price: 6500, oldPrice: 12000, shipping: 0, note: 'توفير 45% + شحن مجاني + هدية تقليدية' }
+        },
+        submitted: false,
+        name: '',
+        phone: '',
+        city: '',
+        errors: { name: false, phone: false, city: false },
+        submitForm() {
+            this.errors.name = !this.name.trim();
+            this.errors.phone = !this.phone.trim();
+            this.errors.city = !this.city.trim();
+            
+            if (!this.errors.name && !this.errors.phone && !this.errors.city) {
+                this.submitted = true;
+                // Form submission logic can be connected here
+            }
+        }
+    }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-beige font-semibold uppercase tracking-wider text-sm">عرض خاص ومحدود</span>
+                <h2 class="font-cairo font-bold text-3xl md:text-4xl text-brand-dark">احصل على انتعاشك الآن في ثوانٍ</h2>
+                <div class="w-16 h-1 bg-brand-beige mx-auto rounded"></div>
+                <p class="text-slate-500">املأ الاستمارة أدناه لتأكيد طلبك. الدفع عند الاستلام والتوصيل سريع لباب منزلك.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Offer Choices (Right side in RTL) -->
+                <div class="lg:col-span-7 space-y-4">
+                    <h3 class="font-cairo font-bold text-xl text-brand-dark mb-4 text-right">الخطوة 1: اختر العرض المناسب لك</h3>
+                    
+                    <!-- Offer 1 -->
+                    <div @click="selectedOffer = 1" :class="selectedOffer == 1 ? 'border-brand-dark bg-brand-beigeLight/20' : 'border-slate-200 hover:border-brand-beige'" class="border-2 rounded-2xl p-5 cursor-pointer transition-all duration-300 flex items-center justify-between text-right relative">
+                        <div class="flex items-center gap-4">
+                            <span :class="selectedOffer == 1 ? 'border-brand-dark bg-brand-dark' : 'border-slate-300 bg-white'" class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white" x-show="selectedOffer == 1"></span>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-brand-dark text-base sm:text-lg" x-text="offers[1].name"></h4>
+                                <p class="text-xs text-slate-500" x-text="offers[1].note"></p>
+                            </div>
+                        </div>
+                        <div class="text-left shrink-0">
+                            <span class="block font-extrabold text-brand-dark text-xl sm:text-2xl" x-text="offers[1].price + ' د.ج'"></span>
+                            <span class="block text-xs text-slate-400 line-through" x-text="offers[1].oldPrice + ' د.ج'"></span>
+                        </div>
+                    </div>
+
+                    <!-- Offer 2 (Most Popular) -->
+                    <div @click="selectedOffer = 2" :class="selectedOffer == 2 ? 'border-brand-dark bg-brand-beigeLight/30 ring-2 ring-brand-beige/30' : 'border-slate-200 hover:border-brand-beige'" class="border-2 rounded-2xl p-5 cursor-pointer transition-all duration-300 flex items-center justify-between text-right relative overflow-hidden">
+                        <!-- Pop-tag -->
+                        <span class="absolute top-0 left-0 bg-brand-beige text-brand-dark font-bold text-[10px] sm:text-xs py-1 px-4 rounded-br-2xl shadow-sm">
+                            العرض الأكثر توفيراً وطلباً
+                        </span>
+                        <div class="flex items-center gap-4 pt-2 sm:pt-0">
+                            <span :class="selectedOffer == 2 ? 'border-brand-dark bg-brand-dark' : 'border-slate-300 bg-white'" class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white" x-show="selectedOffer == 2"></span>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-brand-dark text-base sm:text-lg" x-text="offers[2].name"></h4>
+                                <p class="text-xs text-brand-dark font-medium" x-text="offers[2].note"></p>
+                            </div>
+                        </div>
+                        <div class="text-left shrink-0 pt-2 sm:pt-0">
+                            <span class="block font-extrabold text-brand-dark text-xl sm:text-2xl" x-text="offers[2].price + ' د.ج'"></span>
+                            <span class="block text-xs text-slate-400 line-through" x-text="offers[2].oldPrice + ' د.ج'"></span>
+                        </div>
+                    </div>
+
+                    <!-- Offer 3 -->
+                    <div @click="selectedOffer = 3" :class="selectedOffer == 3 ? 'border-brand-dark bg-brand-beigeLight/20' : 'border-slate-200 hover:border-brand-beige'" class="border-2 rounded-2xl p-5 cursor-pointer transition-all duration-300 flex items-center justify-between text-right relative">
+                        <div class="flex items-center gap-4">
+                            <span :class="selectedOffer == 3 ? 'border-brand-dark bg-brand-dark' : 'border-slate-300 bg-white'" class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white" x-show="selectedOffer == 3"></span>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-brand-dark text-base sm:text-lg" x-text="offers[3].name"></h4>
+                                <p class="text-xs text-slate-500" x-text="offers[3].note"></p>
+                            </div>
+                        </div>
+                        <div class="text-left shrink-0">
+                            <span class="block font-extrabold text-brand-dark text-xl sm:text-2xl" x-text="offers[3].price + ' د.ج'"></span>
+                            <span class="block text-xs text-slate-400 line-through" x-text="offers[3].oldPrice + ' د.ج'"></span>
+                        </div>
+                    </div>
+
+                    <!-- Order Summary Box -->
+                    <div class="bg-brand-cream border border-brand-beige/30 p-6 rounded-2xl mt-6 space-y-3">
+                        <h4 class="font-bold text-brand-dark text-lg border-b border-brand-beige/25 pb-2 text-right">ملخص الطلب</h4>
+                        <div class="flex justify-between text-sm text-slate-600">
+                            <span>المنتج المحدد:</span>
+                            <span class="font-medium text-brand-dark" x-text="offers[selectedOffer].name"></span>
+                        </div>
+                        <div class="flex justify-between text-sm text-slate-600">
+                            <span>الشحن والتوصيل:</span>
+                            <span class="text-brand-greenLight font-bold" x-text="offers[selectedOffer].shipping === 0 ? 'مجاني بالكامل' : offers[selectedOffer].shipping + ' د.ج'"></span>
+                        </div>
+                        <div class="flex justify-between text-base font-bold text-brand-dark pt-2 border-t border-dashed border-brand-beige/25">
+                            <span>المجموع الكلي المتبقي للدفع:</span>
+                            <span class="text-xl font-extrabold text-brand-dark" x-text="(offers[selectedOffer].price + offers[selectedOffer].shipping) + ' د.ج'"></span>
+                        </div>
+                        <p class="text-[10px] text-slate-400 text-right mt-2"><i class="fa-solid fa-lock text-brand-beige text-xs ml-1"></i> يتم تأمين جميع الطلبات بشحن سريع والدفع الآمن نقداً عند الاستلام (COD).</p>
+                    </div>
+                </div>
+
+                <!-- Form Inputs (Left side in RTL) -->
+                <div class="lg:col-span-5 bg-brand-cream border border-brand-beige/30 p-8 rounded-3xl smooth-shadow relative overflow-hidden">
+                    
+                    <!-- Success Overlay -->
+                    <div x-show="submitted" class="absolute inset-0 bg-white/95 backdrop-blur-sm z-30 flex flex-col items-center justify-center p-6 text-center" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 scale-95" x-transition:enter-end="opacity-100 scale-100">
+                        <span class="w-16 h-16 bg-brand-dark text-brand-beige rounded-full flex items-center justify-center text-3xl mb-4 shadow-lg">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                        <h4 class="font-cairo font-bold text-2xl text-brand-dark mb-2">تم استلام طلبك بنجاح!</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">
+                            شكراً لثقتك بـ "غسول". سيقوم أحد موظفي خدمة العملاء بالتواصل معك هاتفياً خلال الـ 24 ساعة القادمة لتأكيد العنوان وشحن عبوتك فوراً.
+                        </p>
+                        <button @click="submitted = false; name = ''; phone = ''; city = ''" class="bg-brand-dark text-white font-bold py-2.5 px-6 rounded-full text-sm">
+                            طلب جديد
+                        </button>
+                    </div>
+
+                    <h3 class="font-cairo font-bold text-xl text-brand-dark mb-6 text-right">الخطوة 2: أدخل معلومات الشحن</h3>
+                    
+                    <form @submit.prevent="submitForm" class="space-y-5 text-right">
+                        <!-- Name Input -->
+                        <div class="space-y-1.5">
+                            <label for="full-name" class="block text-sm font-semibold text-brand-dark">الاسم الكامل *</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400"><i class="fa-solid fa-user text-xs"></i></span>
+                                <input type="text" id="full-name" x-model="name" placeholder="مثال: محمد عبد الله" :class="errors.name ? 'border-red-500 focus:ring-red-500' : 'border-slate-200 focus:ring-brand-dark'" class="w-full pr-10 py-3 pl-4 bg-white border rounded-xl text-sm focus:outline-none focus:ring-2 transition-all">
+                            </div>
+                            <p x-show="errors.name" class="text-xs text-red-500 mt-1">الرجاء إدخال الاسم بالكامل</p>
+                        </div>
+
+                        <!-- Phone Input -->
+                        <div class="space-y-1.5">
+                            <label for="phone-number" class="block text-sm font-semibold text-brand-dark">رقم الهاتف المستلم *</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400"><i class="fa-solid fa-phone text-xs"></i></span>
+                                <input type="tel" id="phone-number" x-model="phone" placeholder="مثال: 05XXXXXXXX" :class="errors.phone ? 'border-red-500 focus:ring-red-500' : 'border-slate-200 focus:ring-brand-dark'" class="w-full pr-10 py-3 pl-4 bg-white border rounded-xl text-sm focus:outline-none focus:ring-2 transition-all text-left dir-ltr">
+                            </div>
+                            <p x-show="errors.phone" class="text-xs text-red-500 mt-1">الرجاء إدخال رقم هاتف صحيح لنتواصل معك</p>
+                        </div>
+
+                        <!-- City Input -->
+                        <div class="space-y-1.5">
+                            <label for="city" class="block text-sm font-semibold text-brand-dark">المدينة *</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400"><i class="fa-solid fa-map-pin text-xs"></i></span>
+                                <input type="text" id="city" x-model="city" placeholder="مثال: الرياض / دبي" :class="errors.city ? 'border-red-500 focus:ring-red-500' : 'border-slate-200 focus:ring-brand-dark'" class="w-full pr-10 py-3 pl-4 bg-white border rounded-xl text-sm focus:outline-none focus:ring-2 transition-all">
+                            </div>
+                            <p x-show="errors.city" class="text-xs text-red-500 mt-1">الرجاء تحديد المدينة للتوصيل</p>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-brand-dark hover:bg-brand-greenLight text-white font-bold py-4 rounded-xl shadow-lg border border-brand-beige/20 hover:border-brand-beige transition-all duration-300 flex items-center justify-center gap-3 mt-8">
+                            <i class="fa-solid fa-cart-shopping text-brand-beige"></i>
+                            <span class="text-base">تأكيد الطلب الآن - الدفع عند الاستلام</span>
+                        </button>
+                    </form>
+
+                    <!-- Safe Shopping Elements -->
+                    <div class="grid grid-cols-2 gap-4 mt-6 pt-6 border-t border-brand-beige/25">
+                        <div class="flex items-center gap-2 justify-end text-right">
+                            <span class="text-xs text-slate-500 leading-tight">ضمان استرجاع مجاني خلال 14 يوم</span>
+                            <span class="bg-brand-dark/5 p-2 rounded-lg text-brand-dark text-sm"><i class="fa-solid fa-shield-halved"></i></span>
+                        </div>
+                        <div class="flex items-center gap-2 justify-end text-right">
+                            <span class="text-xs text-slate-500 leading-tight">دفع عند الاستلام آمن 100%</span>
+                            <span class="bg-brand-dark/5 p-2 rounded-lg text-brand-dark text-sm"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-dark text-white border-t border-brand-beige/20 pt-16 pb-8 relative overflow-hidden">
+        <!-- Visual Accent Circle -->
+        <div class="absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-brand-beige/5 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-12 border-b border-brand-beige/10">
+                
+                <!-- Column 1: Brand Info -->
+                <div class="space-y-4 text-right">
+                    <a href="#" class="flex items-center gap-2">
+                        <img src="assets/Artboard 3 copy 2.png" alt="غسول - Ghasoul Logo" class="h-12 w-auto bg-brand-cream/10 p-1 rounded-xl">
+                        <span class="font-cairo font-bold text-xl text-white">غسول <span class="text-brand-beige font-light">Ghasoul</span></span>
+                    </a>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        نحن نؤمن بعافية الماضي وبساطة الطبيعة. "غسول" يعيد التوازن الطبيعي للفم باستخدام خلاصة النعناع والملح الصخري، دون أية مواد حافظة أو إضافات كيميائية ضارة.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="space-y-4 text-right md:pr-12">
+                    <h4 class="font-bold text-brand-beige text-base">روابط سريعة</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#why-ghasoul" class="hover:text-brand-beige transition-colors">لماذا غسول؟</a></li>
+                        <li><a href="#problem-solution" class="hover:text-brand-beige transition-colors">المشكلة والحل</a></li>
+                        <li><a href="#ingredients" class="hover:text-brand-beige transition-colors">مكوناتنا الطبيعية</a></li>
+                        <li><a href="https://www.instagram.com/lotion_officiel/?__pwa=1#" target="_blank" rel="noopener noreferrer" class="hover:text-brand-beige transition-colors">اطلب عبوتك الآن</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact & Guarantees -->
+                <div class="space-y-4 text-right">
+                    <h4 class="font-bold text-brand-beige text-base">تواصل معنا وضماناتنا</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        لأي استفسار أو طلبات خاصة أو تجارية، لا تتردد في التواصل مع فريق الدعم الفني لغسول.
+                    </p>
+                    <!-- Social Media Links -->
+                    <div class="flex gap-4 justify-start pt-2">
+                        <a href="https://www.instagram.com/lotion_officiel/?__pwa=1#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-beige hover:text-brand-dark flex items-center justify-center transition-all duration-300 text-white"><i class="fa-brands fa-instagram text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-beige hover:text-brand-dark flex items-center justify-center transition-all duration-300 text-white"><i class="fa-brands fa-tiktok text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-beige hover:text-brand-dark flex items-center justify-center transition-all duration-300 text-white"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-beige hover:text-brand-dark flex items-center justify-center transition-all duration-300 text-white"><i class="fa-brands fa-whatsapp text-lg"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright bar -->
+            <div class="flex flex-col sm:flex-row justify-between items-center pt-8 text-xs text-slate-500 gap-4">
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-brand-beige transition-colors">سياسة الخصوصية</a>
+                    <a href="#" class="hover:text-brand-beige transition-colors">شروط الخدمة</a>
+                    <a href="#" class="hover:text-brand-beige transition-colors">سياسة الاسترجاع والتبديل</a>
+                </div>
+                <div>
+                    &copy; 2026 غسول (Ghasoul). جميع الحقوق محفوظة. تم التطوير بشغف وعناية طبيعية.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
